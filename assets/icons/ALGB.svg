@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+
+<!-- 背景 -->
+<circle cx="150" cy="150" r="140" fill="#3949AB"/>
+
+<!-- 影 -->
+<ellipse cx="150" cy="250" rx="75" ry="15"
+fill="#000" opacity=".2"/>
+
+<!-- 顔 -->
+<circle cx="150" cy="120" r="60"
+fill="#FFE0B2"/>
+
+<!-- 髪 -->
+<path d="
+M90 110
+Q150 35 210 110"
+fill="#263238"/>
+
+<!-- 目 -->
+<circle cx="125" cy="125" r="8" fill="#222"/>
+<circle cx="175" cy="125" r="8" fill="#222"/>
+
+<!-- 体 -->
+<path d="
+M90 200
+Q150 160 210 200
+L220 260
+L80 260Z"
+fill="#1565C0"/>
+
+
+<!-- 眼鏡 -->
+<circle cx="125" cy="125" r="18"
+fill="none"
+stroke="#222"
+stroke-width="4"/>
+
+<circle cx="175" cy="125" r="18"
+fill="none"
+stroke="#222"
+stroke-width="4"/>
+
+<line x1="143" y1="125"
+x2="157" y2="125"
+stroke="#222"
+stroke-width="4"/>
+
+
+<!-- 本 -->
+<rect x="95"
+y="170"
+width="70"
+height="55"
+rx="5"
+fill="white"/>
+
+<line x1="130"
+y1="170"
+x2="130"
+y2="225"
+stroke="#3949AB"
+stroke-width="4"/>
+
+
+<!-- 鉛筆 -->
+<line x1="180"
+y1="170"
+x2="230"
+y2="220"
+stroke="#FFD54F"
+stroke-width="12"
+stroke-linecap="round"/>
+
+
+<!-- タイプ -->
+<text x="115"
+y="285"
+font-size="28"
+font-weight="bold"
+fill="white">
+
+ALGB
+
+</text>
+
+</svg>

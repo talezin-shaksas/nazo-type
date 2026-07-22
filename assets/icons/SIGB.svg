@@ -1,0 +1,62 @@
+<svg width="600" height="600"
+xmlns="http://www.w3.org/2000/svg">
+
+
+<defs>
+<linearGradient id="bg">
+<stop stop-color="#d32f2f"/>
+<stop offset="1" stop-color="#4a0000"/>
+</linearGradient>
+</defs>
+
+
+<circle cx="300"
+cy="300"
+r="280"
+fill="url(#bg)"/>
+
+
+<!-- 炎 -->
+
+<path d="
+M300 120
+C220 250 230 390 300 450
+C370 390 380 250 300 120Z"
+fill="#ffca28"/>
+
+
+<path d="
+M300 200
+C270 300 280 360 300 390
+C340 340 330 270 300 200Z"
+fill="#ffffff"/>
+
+
+<!-- 星 -->
+
+<circle cx="430"
+cy="180"
+r="25"
+fill="white"/>
+
+
+<text x="300"
+y="520"
+text-anchor="middle"
+font-size="42"
+font-weight="900"
+fill="white">
+SIGB
+</text>
+
+
+<text x="300"
+y="560"
+text-anchor="middle"
+font-size="25"
+fill="white">
+不屈の挑戦者
+</text>
+
+
+</svg>

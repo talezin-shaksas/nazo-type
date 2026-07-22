@@ -1,0 +1,40 @@
+<svg width="512" height="512" viewBox="0 0 512 512"
+xmlns="http://www.w3.org/2000/svg">
+
+<rect width="512" height="512"
+rx="80"
+fill="#00838f"/>
+
+<circle cx="256" cy="180"
+r="80"
+fill="#ffe0b2"/>
+
+<path d="
+M170 160
+Q256 70 342 160"
+fill="#263238"/>
+
+<circle cx="225" cy="195" r="10"/>
+<circle cx="287" cy="195" r="10"/>
+
+<!-- 螺旋 -->
+<path d="
+M256 300
+C180 250 150 420 256 390
+C350 360 300 280 240 340"
+fill="none"
+stroke="#ffca28"
+stroke-width="12"/>
+
+<circle cx="256" cy="350"
+r="12"
+fill="#ffca28"/>
+
+<text x="256" y="475"
+text-anchor="middle"
+font-size="45"
+fill="white">
+AICV
+</text>
+
+</svg>

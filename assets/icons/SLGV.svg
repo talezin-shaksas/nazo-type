@@ -1,0 +1,44 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#2e7d32"/>
+<stop offset="1" stop-color="#81c784"/>
+</linearGradient>
+</defs>
+
+<circle cx="256" cy="256" r="230" fill="url(#bg)"/>
+
+<!-- head -->
+<circle cx="256" cy="190" r="75" fill="#ffe0b2"/>
+
+<!-- hair -->
+<path d="M180 175 Q256 90 330 175"
+fill="#5d4037"/>
+
+<!-- eyes -->
+<circle cx="225" cy="195" r="10"/>
+<circle cx="287" cy="195" r="10"/>
+
+<!-- smile -->
+<path d="M225 230 Q256 250 287 230"
+stroke="#333"
+stroke-width="8"
+fill="none"/>
+
+<!-- clothes -->
+<path d="M150 420 Q256 300 362 420"
+fill="#43a047"/>
+
+<!-- leaf -->
+<path d="M370 130 Q430 80 420 170 Q380 180 370 130"
+fill="#a5d6a7"/>
+
+<!-- light -->
+<circle cx="256" cy="256" r="210"
+fill="none"
+stroke="white"
+stroke-opacity=".3"
+stroke-width="8"/>
+
+</svg>

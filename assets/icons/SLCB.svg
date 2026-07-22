@@ -1,0 +1,55 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#5e35b1"/>
+<stop offset="1" stop-color="#1a237e"/>
+</linearGradient>
+</defs>
+
+<circle cx="300" cy="300" r="280" fill="url(#bg)"/>
+
+
+<!-- 脳アイコン -->
+<circle cx="300" cy="250" r="100" fill="#f5f5f5"/>
+
+<path d="
+M250 250
+Q300 200 350 250
+Q400 300 330 350
+Q300 390 260 350
+"
+fill="none"
+stroke="#5e35b1"
+stroke-width="15"/>
+
+
+<!-- ノード -->
+
+<circle cx="220" cy="180" r="15" fill="#ffca28"/>
+<circle cx="380" cy="180" r="15" fill="#ffca28"/>
+<circle cx="300" cy="390" r="15" fill="#ffca28"/>
+
+<line x1="220" y1="180" x2="300" y2="250"
+stroke="#ffca28" stroke-width="8"/>
+
+<line x1="380" y1="180" x2="300" y2="250"
+stroke="#ffca28" stroke-width="8"/>
+
+
+<text x="300" y="500"
+text-anchor="middle"
+font-size="42"
+font-weight="900"
+fill="white">
+SLCB
+</text>
+
+<text x="300" y="545"
+text-anchor="middle"
+font-size="25"
+fill="white">
+法則の開拓者
+</text>
+
+</svg>

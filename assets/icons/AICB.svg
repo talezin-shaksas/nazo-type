@@ -1,0 +1,54 @@
+<svg width="512" height="512"
+viewBox="0 0 512 512"
+xmlns="http://www.w3.org/2000/svg">
+
+<rect width="512" height="512"
+rx="80"
+fill="#1565c0"/>
+
+
+<circle cx="256" cy="180"
+r="80"
+fill="#ffe0b2"/>
+
+
+<path d="
+M170 160
+Q256 70 340 160"
+fill="#263238"/>
+
+
+<circle cx="225" cy="190" r="10"/>
+<circle cx="287" cy="190" r="10"/>
+
+
+<path d="
+M170 330
+Q256 280 342 330
+V430
+H170Z"
+fill="#ffffff"/>
+
+
+<rect x="220" y="340"
+width="72"
+height="55"
+fill="#1565c0"/>
+
+
+<line x1="256"
+y1="340"
+x2="256"
+y2="395"
+stroke="white"
+stroke-width="5"/>
+
+
+<text x="256" y="475"
+text-anchor="middle"
+font-size="45"
+fill="white">
+AICB
+</text>
+
+</svg>

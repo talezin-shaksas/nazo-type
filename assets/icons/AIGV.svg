@@ -1,0 +1,49 @@
+<svg width="512" height="512" viewBox="0 0 512 512"
+xmlns="http://www.w3.org/2000/svg">
+
+<rect width="512" height="512" rx="80"
+fill="#4527a0"/>
+
+<circle cx="256" cy="180"
+r="80"
+fill="#ffccbc"/>
+
+<path d="
+M170 170
+Q256 60 342 170"
+fill="#212121"/>
+
+<circle cx="225" cy="195" r="10"/>
+<circle cx="287" cy="195" r="10"/>
+
+<!-- 天秤 -->
+<line x1="256" y1="280"
+x2="256" y2="390"
+stroke="#ffca28"
+stroke-width="12"/>
+
+<line x1="180" y1="310"
+x2="330" y2="310"
+stroke="#ffca28"
+stroke-width="12"/>
+
+<circle cx="200" cy="350"
+r="35"
+fill="none"
+stroke="#ffca28"
+stroke-width="8"/>
+
+<circle cx="310" cy="330"
+r="35"
+fill="none"
+stroke="#ffca28"
+stroke-width="8"/>
+
+<text x="256" y="475"
+text-anchor="middle"
+font-size="45"
+fill="white">
+AIGV
+</text>
+
+</svg>
