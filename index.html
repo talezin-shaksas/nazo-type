@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NAZO TYPE｜謎解き16タイプ診断</title>
+
+<meta name="description" content="20問であなたの謎解きタイプを診断します。">
+
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+🧩 NAZO TYPE
+</div>
+
+<p>謎解き適性16タイプ診断</p>
+
+</header>
+
+<main>
+
+<!-- トップ -->
+<section id="home" class="page active">
+
+<div class="card hero">
+
+<div class="hero-icon">
+🔍
+</div>
+
+<h1>
+あなたの<br>
+謎解きタイプは？
+</h1>
+
+<p>
+20問の質問から<br>
+あなたの攻略スタイルを診断します。
+</p>
+
+<button id="startBtn" class="primary">
+診断開始
+</button>
+
+</div>
+
+</section>
+
+<!-- 質問 -->
+<section id="quiz" class="page">
+
+<div class="quiz-info">
+
+<div id="count">
+1 / 20
+</div>
+
+<div class="bar">
+<div id="barInner"></div>
+</div>
+
+</div>
+
+<div class="card question">
+
+<h2 id="questionNumber">
+Q1
+</h2>
+
+<p id="question">
+質問がここに表示されます
+</p>
+
+<div class="answers">
+
+<button id="yesBtn" class="yes">
+YES
+</button>
+
+<button id="noBtn" class="no">
+NO
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 結果 -->
+<section id="result" class="page">
+
+<div class="card result">
+
+<div id="resultCode" class="code">
+----
+</div>
+
+<img id="typeImage" src="" alt="タイプ画像">
+
+<h1 id="resultName">
+結果
+</h1>
+
+<p id="resultDescription">
+説明
+</p>
+
+<div class="box">
+
+<h3>強み</h3>
+
+<ul id="strength">
+</ul>
+
+</div>
+
+<div class="box">
+
+<h3>おすすめ</h3>
+
+<p id="recommend"></p>
+
+</div>
+
+<div class="box chart">
+
+<h3>能力グラフ</h3>
+
+<div>分析力<span id="power1"></span></div>
+<div>ひらめき<span id="power2"></span></div>
+<div>暗号力<span id="power3"></span></div>
+<div>協調性<span id="power4"></span></div>
+<div>粘り強さ<span id="power5"></span></div>
+
+</div>
+
+<button id="saveBtn" class="secondary">
+画像保存
+</button>
+
+<button id="shareBtn" class="secondary">
+共有
+</button>
+
+<button id="retryBtn" class="primary">
+もう一度
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+NAZO TYPE ©2026
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas"></script>
+
+<script src="js/questions.js"></script>
+<script src="js/types.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
